@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Flappy Bird</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="288" height="512"></canvas>
+        
+        <div id="ui-layer">
+            <div id="start-screen" class="screen">
+                <img src="flappy-bird-assets/sprites/message.png" alt="Get Ready" id="start-message">
+            </div>
+            
+            <div id="game-over-screen" class="screen hidden">
+                <img src="flappy-bird-assets/sprites/gameover.png" alt="Game Over" class="game-over-title">
+                <div class="score-board">
+                    <span class="score-label">SCORE</span>
+                    <span id="final-score" class="score-value">0</span>
+                    <span class="best-label">BEST</span>
+                    <span id="best-score" class="score-value">0</span>
+                </div>
+                <button id="restart-btn"><img src="flappy-bird-assets/sprites/base.png" alt="" style="display:none;">Restart</button>
+            </div>
+            
+            <div id="score-display">0</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
